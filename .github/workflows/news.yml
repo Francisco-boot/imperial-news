@@ -1,19 +1,34 @@
 name: Imperial News
+
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '13,43 * * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: imperial-news
+  cancel-in-progress: false
+
 jobs:
   news:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+
     steps:
       - uses: actions/checkout@v4
-      - run: python scripts/news.py
-      - run: |
+
+      - name: Generar noticias oficiales
+        run: |
+          mkdir -p public
+          python scripts/news.py
+
+      - name: Publicar noticias actualizadas
+        run: |
           git config user.name imperial-news
           git config user.email imperial-news@users.noreply.github.com
           git add public/imperial-feed.json
-          git diff --cached --quiet || git commit -m 'Actualizar noticias oficiales'
+          git diff --cached --quiet || git commit -m "Actualizar noticias oficiales"
           git push
