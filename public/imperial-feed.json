@@ -1,8 +1,23 @@
 {
   "version": "2.0",
-  "updated": "2026-12-06T11:54:41.405544+00:00",
-  "total": 24,
+  "updated": "2026-12-06T20:25:02.488453+00:00",
+  "total": 25,
   "items": [
+    {
+      "id": "official-1749",
+      "title": "Ajustes en Chile y Bolivia.",
+      "originalTitle": "Ajustes en Chile y Bolivia.",
+      "date": "2026-12-07",
+      "category": "Noticias",
+      "body": "Les informamos que a partir del 04 de diciembre de 2026 se realizará una actualización en los precios de determinadas compras con dinero real disponibles en Chile y Bolivia.",
+      "source": "https://ff.garena.com/es/article/1749/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/7d810a7d0498b0d9cd63e78b042b1504.png",
+      "region": "Español",
+      "language": "es",
+      "translated": false,
+      "translationComplete": true,
+      "detailsLoaded": true
+    },
     {
       "id": "official-1743",
       "title": "Free Fire se asocia con Ben 10 para lanzar «Hero Time» con las icónicas transformaciones alienígenas",
