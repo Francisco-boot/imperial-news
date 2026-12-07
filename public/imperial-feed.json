@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "updated": "2026-12-07T02:03:59.245390+00:00",
-  "total": 25,
+  "updated": "2026-12-07T11:28:02.171880+00:00",
+  "total": 26,
   "items": [
     {
       "id": "official-1749",
@@ -15,6 +15,21 @@
       "region": "Español",
       "language": "es",
       "translated": false,
+      "translationComplete": true,
+      "detailsLoaded": true
+    },
+    {
+      "id": "official-1751",
+      "title": "El equipo brasileño Fluxo W7M se corona campeón en la Final Global de las Free Fire World Series (FFWS) 2024",
+      "originalTitle": "Brazil’s Fluxo W7M takes the crown at Free Fire World Series (FFWS) Global Finals 2026",
+      "date": "2026-12-07",
+      "category": "Torneos y competencias",
+      "body": "La victoria de Fluxo W7M supone el segundo título mundial de Free Fire para el equipo, tras su anterior victoria en el campeonato de 2024. La Final Mundial de la Free Fire World Series 2026 se ha convertido en el evento más visto de la historia del juego, con 24 996 853 horas de visualización, según Esports Charts.",
+      "source": "https://ff.garena.com/en/article/1751/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/cdb3cb1711ea3fea82a546c2460e6f7f.png",
+      "region": "Global · traduccion automatica",
+      "language": "en",
+      "translated": true,
       "translationComplete": true,
       "detailsLoaded": true
     },
