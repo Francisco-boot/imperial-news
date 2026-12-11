@@ -1,8 +1,23 @@
 {
   "version": "2.0",
-  "updated": "2026-12-11T04:45:15.107779+00:00",
-  "total": 26,
+  "updated": "2026-12-11T21:54:39.950108+00:00",
+  "total": 27,
   "items": [
+    {
+      "id": "official-1750",
+      "title": "Celebra las fiestas con un toque helado en el evento Winterlands: Before Dawn de Free Fire",
+      "originalTitle": "Celebrate the holidays with an icy twist in Free Fire’s Winterlands: Before Dawn event",
+      "date": "2026-12-11",
+      "category": "Eventos",
+      "body": "Del 16 de diciembre al 5 de enero, los jugadores pueden formar equipo con sus amigos para participar en las batallas del Castillo de Hielo y conseguir recompensas de temporada, además de echar un primer vistazo a las sorpresas del 10.º aniversario de Free Fire.",
+      "source": "https://ff.garena.com/en/article/1750/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/1a83e649503d1162e623105e252aef5f.jpg",
+      "region": "Global · traduccion automatica",
+      "language": "en",
+      "translated": true,
+      "translationComplete": true,
+      "detailsLoaded": true
+    },
     {
       "id": "official-1749",
       "title": "Ajustes en Chile y Bolivia.",
