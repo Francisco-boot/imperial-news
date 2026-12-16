@@ -1,8 +1,23 @@
 {
   "version": "2.0",
-  "updated": "2026-12-15T06:33:21.825474+00:00",
-  "total": 27,
+  "updated": "2026-12-16T02:38:49.787069+00:00",
+  "total": 28,
   "items": [
+    {
+      "id": "official-1758",
+      "title": "Notas del Parche",
+      "originalTitle": "Notas del Parche",
+      "date": "2026-12-16",
+      "category": "Actualizaciones",
+      "body": "¡Un nuevo campo de batalla helado te espera! ¡Sujétate de un Búho nevado y vuela por los cielos!",
+      "source": "https://ff.garena.com/es/article/1758/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/65ddeaa2dc8a034af040aca02e078265.png",
+      "region": "Español",
+      "language": "es",
+      "translated": false,
+      "translationComplete": true,
+      "detailsLoaded": true
+    },
     {
       "id": "official-1750",
       "title": "Celebra las fiestas con un toque helado en el evento Winterlands: Before Dawn de Free Fire",
