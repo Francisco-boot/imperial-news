@@ -1,8 +1,23 @@
 {
   "version": "2.0",
-  "updated": "2026-12-28T00:59:14.753187+00:00",
-  "total": 29,
+  "updated": "2026-12-28T08:00:46.805460+00:00",
+  "total": 30,
   "items": [
+    {
+      "id": "official-1786",
+      "title": "Free Fire kicks off a year-long 10th anniversary campaign celebrating its global community",
+      "originalTitle": "Free Fire kicks off a year-long 10th anniversary campaign celebrating its global community",
+      "date": "2026-12-28",
+      "category": "Eventos",
+      "body": "Alongside seasonal events, 10 surprises are in store throughout the year, shaped by player requests and featuring firsts for the game. The first three launch globally on January 1",
+      "source": "https://ff.garena.com/en/article/1786/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/4d6b2dd464afc073278205627b2edbb1.jpg",
+      "region": "Global · traduccion parcial o pendiente",
+      "language": "en",
+      "translated": false,
+      "translationComplete": false,
+      "detailsLoaded": true
+    },
     {
       "id": "official-1758",
       "title": "Notas del Parche",
