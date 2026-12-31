@@ -1,8 +1,23 @@
 {
   "version": "2.0",
-  "updated": "2026-12-31T15:43:51.194458+00:00",
-  "total": 30,
+  "updated": "2026-12-31T21:51:03.765947+00:00",
+  "total": 31,
   "items": [
+    {
+      "id": "official-1779",
+      "title": "Actualizaciones de parches (1 de enero)",
+      "originalTitle": "Patch Updates (Jan. 1)",
+      "date": "2027-01-01",
+      "category": "Actualizaciones",
+      "body": "«¡Descubre 10 grandes eventos en una celebración de un año de nuestro 10.º aniversario!»",
+      "source": "https://ff.garena.com/en/article/1779/",
+      "image": "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/4d6b2dd464afc073278205627b2edbb1.jpg",
+      "region": "Global · traduccion automatica",
+      "language": "en",
+      "translated": true,
+      "translationComplete": true,
+      "detailsLoaded": true
+    },
     {
       "id": "official-1786",
       "title": "Free Fire da el pistoletazo de salida a una campaña de un año de duración para celebrar su 10.º aniversario con su comunidad global",
